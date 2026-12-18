@@ -1,0 +1,6 @@
+{
+  "name": "Clinical Interop Workbench",
+  "description": "Reusable multi-specialty clinical data architecture, KNART/CDS Hooks simulator, 2026 EHR & USCDI v3 regulatory matrix, and FHIR interface engineering portfolio blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
